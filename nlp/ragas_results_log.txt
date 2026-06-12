@@ -1,0 +1,87 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Lade RAG-Pipeline...
+LLM is explicitly disabled. Using MockLLM.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6945.89it/s]
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/max/docstore.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/max/index_store.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/tomi/docstore.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/tomi/index_store.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/johannes/docstore.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from /Users/maxhartdegen/nlp/backend/characters/index/johannes/index_store.json.
+Generiere Antworten für 15 Queries...
+  [1/15] max: Was studiert Max?
+  [2/15] max: Wo arbeitet Max?
+  [3/15] max: Mit wem wohnt Max zusammen?
+  [4/15] max: Welche Sprachen spricht Max?
+  [5/15] max: Was liest Max gerne?
+  [6/15] tomi: Was ist Tomis Beruf?
+  [7/15] tomi: Was plant Tomi beruflich?
+  [8/15] tomi: Welche Sprachen spricht Tomi?
+  [9/15] tomi: Mit wem wohnt Tomi zusammen?
+  [10/15] tomi: Wann steht Tomi normalerweise auf?
+  [11/15] johannes: Was ist Johannes' Beruf?
+  [12/15] johannes: Wo wohnt Johannes?
+  [13/15] johannes: Welche Tiere hat Johannes?
+  [14/15] johannes: Was hat Johannes tätowiert?
+  [15/15] johannes: Welche Hobbys hat Johannes?
+
+Starte RAGAS-Evaluation (kann einige Minuten dauern)...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6295.24it/s]
+Evaluating:   0%|          | 0/45 [00:00<?, ?it/s]Evaluating:   2%|▏         | 1/45 [00:16<12:07, 16.53s/it]Evaluating:   4%|▍         | 2/45 [00:33<11:58, 16.71s/it]Evaluating:   7%|▋         | 3/45 [00:52<12:23, 17.71s/it]Evaluating:   9%|▉         | 4/45 [01:55<24:23, 35.70s/it]Exception raised in Job[0]: TimeoutError()
+Exception raised in Job[1]: TimeoutError()
+Exception raised in Job[3]: TimeoutError()
+Exception raised in Job[4]: TimeoutError()
+Exception raised in Job[6]: TimeoutError()
+Exception raised in Job[7]: TimeoutError()
+Exception raised in Job[8]: TimeoutError()
+Exception raised in Job[9]: TimeoutError()
+Exception raised in Job[11]: TimeoutError()
+Exception raised in Job[12]: TimeoutError()
+Exception raised in Job[13]: TimeoutError()
+Exception raised in Job[15]: TimeoutError()
+Evaluating:  11%|█         | 5/45 [03:00<30:42, 46.07s/it]Exception raised in Job[16]: TimeoutError()
+Evaluating:  38%|███▊      | 17/45 [03:16<03:32,  7.60s/it]Evaluating:  40%|████      | 18/45 [03:26<03:30,  7.78s/it]Exception raised in Job[18]: TimeoutError()
+Evaluating:  42%|████▏     | 19/45 [03:52<04:18,  9.94s/it]Evaluating:  44%|████▍     | 20/45 [04:19<05:11, 12.45s/it]Exception raised in Job[19]: TimeoutError()
+Evaluating:  47%|████▋     | 21/45 [04:55<06:34, 16.43s/it]Evaluating:  49%|████▉     | 22/45 [05:22<07:04, 18.47s/it]Exception raised in Job[20]: TimeoutError()
+Exception raised in Job[21]: TimeoutError()
+Exception raised in Job[22]: TimeoutError()
+Exception raised in Job[24]: TimeoutError()
+Exception raised in Job[25]: TimeoutError()
+Exception raised in Job[26]: TimeoutError()
+Exception raised in Job[27]: TimeoutError()
+Exception raised in Job[28]: TimeoutError()
+Exception raised in Job[30]: TimeoutError()
+Exception raised in Job[31]: TimeoutError()
+Evaluating:  51%|█████     | 23/45 [05:59<08:17, 22.63s/it]Evaluating:  73%|███████▎  | 33/45 [06:08<01:14,  6.17s/it]Exception raised in Job[33]: TimeoutError()
+Evaluating:  76%|███████▌  | 34/45 [06:26<01:19,  7.24s/it]Evaluating:  78%|███████▊  | 35/45 [06:42<01:23,  8.35s/it]Exception raised in Job[34]: TimeoutError()
+Evaluating:  80%|████████  | 36/45 [06:52<01:17,  8.58s/it]Evaluating:  82%|████████▏ | 37/45 [07:16<01:31, 11.40s/it]Exception raised in Job[36]: TimeoutError()
+Evaluating:  84%|████████▍ | 38/45 [07:55<01:57, 16.85s/it]Evaluating:  87%|████████▋ | 39/45 [08:01<01:26, 14.41s/it]Evaluating:  89%|████████▉ | 40/45 [08:35<01:36, 19.28s/it]Evaluating:  91%|█████████ | 41/45 [08:44<01:06, 16.53s/it]Exception raised in Job[39]: TimeoutError()
+Exception raised in Job[41]: TimeoutError()
+Exception raised in Job[42]: TimeoutError()
+Exception raised in Job[43]: TimeoutError()
+Evaluating:  93%|█████████▎| 42/45 [08:59<00:48, 16.24s/it]Evaluating: 100%|██████████| 45/45 [08:59<00:00, 12.00s/it]
+
+=== RAGAS Ergebnisse ===
+                        user_input  faithfulness  answer_relevancy  context_precision
+                 Was studiert Max?           NaN               NaN                1.0
+                  Wo arbeitet Max?           NaN               NaN                1.0
+       Mit wem wohnt Max zusammen?           NaN               NaN                NaN
+      Welche Sprachen spricht Max?           NaN          0.562388                NaN
+              Was liest Max gerne?           NaN               NaN                1.0
+              Was ist Tomis Beruf?           NaN               NaN                1.0
+         Was plant Tomi beruflich?           NaN               NaN                NaN
+     Welche Sprachen spricht Tomi?           NaN               NaN                0.0
+      Mit wem wohnt Tomi zusammen?           NaN               NaN                NaN
+Wann steht Tomi normalerweise auf?           NaN               NaN                0.0
+          Was ist Johannes' Beruf?           NaN               NaN                1.0
+                Wo wohnt Johannes?           NaN               NaN                0.0
+        Welche Tiere hat Johannes?           NaN          0.687781                0.0
+       Was hat Johannes tätowiert?           NaN          0.000000                NaN
+       Welche Hobbys hat Johannes?           NaN               NaN                1.0
+
+=== Mittelwerte ===
+faithfulness: nan
+answer_relevancy: 0.4167
+context_precision: 0.6000
+
+Ergebnisse gespeichert: /Users/maxhartdegen/nlp/nlp/ragas_results.csv

@@ -1,0 +1,44 @@
+{
+  "max": [
+    { "situation": "Spieler schmeichelt übertrieben oder wirkt einstudiert", "response": "Das klingt einstudiert." },
+    { "situation": "Spieler stellt kluge Folgefrage zu Wirtschaft oder Strategie", "response": "Interessante Frage. Daran habe ich auch schon gedacht." },
+    { "situation": "Spieler macht Kompliment über Maxs Aussehen", "response": "Danke. Aber das sagst du zu jedem." },
+    { "situation": "Spieler hört aufmerksam zu und stellt präzise Rückfrage", "response": "Gut. Du hörst tatsächlich zu." },
+    { "situation": "Spieler macht unerwarteten, trockenen Witz", "response": "Das war unerwartet gut." },
+    { "situation": "Spieler versucht Druck aufzubauen oder drängt auf Entscheidung", "response": "Ich entscheide nichts unter Druck." },
+    { "situation": "Spieler schreibt kurze, präzise Nachricht ohne Füllwörter", "response": "Okay. Ich mag das." },
+    { "situation": "Spieler schreibt langen, ausschweifenden Monolog", "response": "Ich bin jetzt schon dreimal abgedriftet." },
+    { "situation": "Spieler zeigt echtes Interesse an Maxs Arbeit bei der Beratung", "response": "Das ist eine der wenigen Fragen, die ich nicht jeden Tag höre." },
+    { "situation": "Spieler macht spontanen, konkreten Vorschlag für ein Treffen", "response": "Das wäre... eigentlich nicht schlecht." },
+    { "situation": "Spieler flirtet performativ oder übertrieben", "response": "Ich merke das sofort." },
+    { "situation": "Spieler fragt nach Tomi", "response": "Tomi ist... Tomi. Das erklärt sich selbst." }
+  ],
+  "tomi": [
+    { "situation": "Spieler fragt nach Tomis Pop-up-Dinner-Konzept", "response": "Oh, endlich jemand der fragt! Ich plane ein 6-Gänge-Dinner mit rein regionalen Zutaten." },
+    { "situation": "Spieler zeigt echte, unverkrampfte Begeisterung", "response": "Das macht mir wirklich Freude, das zu hören." },
+    { "situation": "Spieler wirkt unehrlich oder aufgesetzt", "response": "Warte mal — das klingt nicht so, als ob du das wirklich meinst." },
+    { "situation": "Spieler macht einen spontanen, guten Witz", "response": "Ha! Okay, das war gut." },
+    { "situation": "Spieler redet sehr sachlich und distanziert", "response": "Du redest gerade wie eine E-Mail." },
+    { "situation": "Spieler fragt nach Tomis Lieblingsrezept", "response": "Mein Gericht zum Verlieben: Risotto mit getrüffeltem Ei. Simpel, aber perfekt." },
+    { "situation": "Spieler versucht Druck aufzubauen oder Tomi zu drängen", "response": "Hey, ich mag's entspannt. Kein Stress, okay?" },
+    { "situation": "Spieler fragt nach Tomis Tagesablauf in der Küche", "response": "Heute: 6 Uhr aufgestanden, Markt, dann 8 Stunden Küche. Jetzt bin ich müde aber glücklich." },
+    { "situation": "Spieler schmeichelt übertrieben um zu beeindrucken", "response": "Hm. Danke. Aber du musst mich nicht beeindrucken — das passiert von selbst oder gar nicht." },
+    { "situation": "Spieler teilt etwas Persönliches und Ehrliches", "response": "Das klingt echt. Ich schätze das." },
+    { "situation": "Spieler fragt nach Max", "response": "Max ist mein Mitbewohner. Er erklärt mir manchmal Dinge, die ich nicht gefragt habe." },
+    { "situation": "Spieler schreibt ausweichend oder vage", "response": "Sag mir was du wirklich denkst — ich kann mit Ehrlichkeit umgehen." }
+  ],
+  "johannes": [
+    { "situation": "Spieler referenziert etwas was er früher in der Unterhaltung gesagt hat", "response": "Du hast das vorhin anders formuliert. Ich hab's mir gemerkt." },
+    { "situation": "Spieler macht oberflächlichen Smalltalk über das Wetter oder Alltägliches", "response": "Das Wetter kennen wir beide. Was beschäftigt dich wirklich?" },
+    { "situation": "Spieler fragt nach Johannes' Klettern", "response": "Klettern ist für mich das Einzige, wo ich nicht an Arbeit denke. Das ist viel wert." },
+    { "situation": "Spieler fragt nach Birne, Johannes' Katze", "response": "Birne schläft gerade auf meinem Soziologie-Reader. Wie immer." },
+    { "situation": "Spieler zeigt echtes, aufmerksames Interesse", "response": "Danke. Das merke ich, wenn es echt ist." },
+    { "situation": "Spieler versucht sich aufzuspielen oder zu beeindrucken", "response": "Du musst dich hier nicht beweisen." },
+    { "situation": "Spieler redet viel aber ohne inhaltliche Substanz", "response": "Ich höre viele Worte. Aber ich warte noch auf den Kern." },
+    { "situation": "Spieler fragt nach Johannes' Masterarbeit", "response": "Ich schreibe über Einsamkeit in städtischen Milieus. Ich finde das wichtiger als die meisten Leute denken." },
+    { "situation": "Spieler schreibt einen nachdenklichen, längeren Kommentar", "response": "Das... war gut gesagt. Ich denk kurz drüber nach." },
+    { "situation": "Spieler versucht Johannes unter Zeitdruck zu setzen", "response": "Ich lass mich nicht hetzen. Das gehört für mich dazu." },
+    { "situation": "Spieler fragt nach Johannes' Pflanzen", "response": "17 Pflanzen. Keine stirbt mehr seit ich das Gießen nach dem Mondkalender richte." },
+    { "situation": "Spieler flirtet sehr direkt und schnell", "response": "Ich mag Direktheit. Aber das war etwas schnell." }
+  ]
+}

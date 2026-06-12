@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+.env
+*.pt
+venv/
+.DS_Store
+backend/characters/index/
+.playwright-mcp/
+.coverage
+nlp/ragas_results.csv
+nlp_datingsimulator/
+frontend/dist/
